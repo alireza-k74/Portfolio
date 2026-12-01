@@ -4,7 +4,8 @@
   "overview": {
     "label": "Overview",
     "categories": "Categories",
-    "skills": "Skills"
+    "skills": "Skills",
+    "testing": "Testing & QA"
   },
   "proficiency": {
     "title": "Proficiency",
@@ -32,5 +33,57 @@
     "performance-architecture": "Performance, caching, and engineering principles.",
     "ui-media": "Animation, gestures, and media handling.",
     "ai": "Cursor, agents, and AI-assisted workflows."
+  },
+  "testing": {
+    "title": "Testing & Quality Assurance",
+    "description": "A practical testing approach across React Native and React / Next.js — from isolated business logic to complete user journeys.",
+    "categoriesTitle": "Testing levels",
+    "projectDependent": "Project-dependent",
+    "note": "Vitest, Jest, and Playwright are selected based on project requirements. Not every project uses every tool.",
+    "categories": {
+      "unit": {
+        "title": "Unit Testing",
+        "description": "Testing isolated functions and business logic."
+      },
+      "store": {
+        "title": "Store Testing",
+        "description": "Testing Zustand stores, state updates, and actions."
+      },
+      "component": {
+        "title": "Component Testing",
+        "description": "Testing UI components and user interactions."
+      },
+      "integration": {
+        "title": "Integration Testing",
+        "description": "Testing interactions between application modules."
+      },
+      "smoke": {
+        "title": "Smoke Testing",
+        "description": "Verifying that the application starts and renders correctly."
+      },
+      "e2e": {
+        "title": "E2E Testing",
+        "description": "Testing complete user journeys on devices, simulators, or browsers."
+      }
+    },
+    "platforms": {
+      "mobile": {
+        "title": "Mobile Testing — React Native",
+        "description": "Unit, component, store, and E2E coverage for Android and iOS."
+      },
+      "web": {
+        "title": "Web Testing — React / Next.js",
+        "description": "Component, integration, and browser E2E testing for web apps."
+      }
+    },
+    "tools": {
+      "jest": "Unit testing and test execution.",
+      "vitest": "Unit and integration testing for modern web stacks.",
+      "testing-library-react-native": "Component and integration testing for React Native UI.",
+      "testing-library-react": "Component behavior and user interaction testing.",
+      "zustand-store-testing": "Testing application state, actions, and business logic.",
+      "maestro": "End-to-end testing on Android and iOS devices and simulators.",
+      "playwright": "End-to-end browser testing for critical user flows."
+    }
   }
 }

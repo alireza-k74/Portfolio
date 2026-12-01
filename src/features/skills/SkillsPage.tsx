@@ -3,8 +3,15 @@ import { useTranslation } from 'react-i18next'
 import { Page, PageHeader } from '@/components/common/Page'
 import { SkillCategoryCard } from '@/features/skills/SkillCategoryCard'
 import { SkillsProficiencyChart } from '@/features/skills/SkillsProficiencyChart'
+import { TestingQaSection } from '@/features/skills/TestingQaSection'
 import { skillCategories } from '@/data/skills'
 import { cn } from '@/lib/utils'
+
+const navLinkClassName = cn(
+  'inline-flex rounded-md border border-border/80 bg-card/60 px-3 py-1.5 text-sm text-muted-foreground transition-colors',
+  'hover:border-border hover:bg-card hover:text-foreground',
+  'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
+)
 
 export function SkillsPage() {
   const { t } = useTranslation('skills')
@@ -50,18 +57,16 @@ export function SkillsPage() {
         <ul className="flex w-max gap-2">
           {skillCategories.map((category) => (
             <li key={category.id}>
-              <a
-                href={`#skill-${category.id}`}
-                className={cn(
-                  'inline-flex rounded-md border border-border/80 bg-card/60 px-3 py-1.5 text-sm text-muted-foreground transition-colors',
-                  'hover:border-border hover:bg-card hover:text-foreground',
-                  'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
-                )}
-              >
+              <a href={`#skill-${category.id}`} className={navLinkClassName}>
                 {t(`categories.${category.id}`)}
               </a>
             </li>
           ))}
+          <li>
+            <a href="#testing-qa" className={navLinkClassName}>
+              {t('overview.testing')}
+            </a>
+          </li>
         </ul>
       </nav>
 
@@ -70,6 +75,8 @@ export function SkillsPage() {
           <SkillCategoryCard key={category.id} category={category} />
         ))}
       </div>
+
+      <TestingQaSection />
     </Page>
   )
 }

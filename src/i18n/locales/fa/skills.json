@@ -4,7 +4,8 @@
   "overview": {
     "label": "نمای کلی",
     "categories": "دسته‌ها",
-    "skills": "مهارت‌ها"
+    "skills": "مهارت‌ها",
+    "testing": "تست و تضمین کیفیت"
   },
   "proficiency": {
     "title": "سطح تسلط",
@@ -32,5 +33,57 @@
     "performance-architecture": "Performance، Caching و اصول مهندسی نرم‌افزار.",
     "ui-media": "انیمیشن، ژست و پردازش رسانه.",
     "ai": "Cursor، Agentها و جریان‌های AI-Assisted."
+  },
+  "testing": {
+    "title": "تست و تضمین کیفیت",
+    "description": "رویکردی عملی به تست در React Native و React / Next.js — از منطق کسب‌وکار ایزوله تا مسیرهای کامل کاربر.",
+    "categoriesTitle": "سطوح تست",
+    "projectDependent": "وابسته به پروژه",
+    "note": "Vitest، Jest و Playwright بر اساس نیاز هر پروژه انتخاب می‌شوند. همه ابزارها در همه پروژه‌ها استفاده نمی‌شوند.",
+    "categories": {
+      "unit": {
+        "title": "Unit Testing",
+        "description": "تست توابع ایزوله و منطق کسب‌وکار."
+      },
+      "store": {
+        "title": "Store Testing",
+        "description": "تست Zustand storeها، به‌روزرسانی وضعیت و actionها."
+      },
+      "component": {
+        "title": "Component Testing",
+        "description": "تست کامپوننت‌های UI و تعامل کاربر."
+      },
+      "integration": {
+        "title": "Integration Testing",
+        "description": "تست تعامل بین ماژول‌های برنامه."
+      },
+      "smoke": {
+        "title": "Smoke Testing",
+        "description": "اطمینان از اینکه برنامه به‌درستی اجرا و رندر می‌شود."
+      },
+      "e2e": {
+        "title": "E2E Testing",
+        "description": "تست مسیرهای کامل کاربر روی دستگاه، شبیه‌ساز یا مرورگر."
+      }
+    },
+    "platforms": {
+      "mobile": {
+        "title": "تست موبایل — React Native",
+        "description": "پوشش Unit، Component، Store و E2E برای Android و iOS."
+      },
+      "web": {
+        "title": "تست وب — React / Next.js",
+        "description": "تست Component، Integration و E2E مرورگر برای اپلیکیشن‌های وب."
+      }
+    },
+    "tools": {
+      "jest": "Unit testing و اجرای تست‌ها.",
+      "vitest": "Unit و Integration testing برای پشته‌های مدرن وب.",
+      "testing-library-react-native": "تست Component و Integration برای UI در React Native.",
+      "testing-library-react": "تست رفتار کامپوننت و تعامل کاربر.",
+      "zustand-store-testing": "تست وضعیت برنامه، actionها و منطق کسب‌وکار.",
+      "maestro": "تست End-to-End روی دستگاه‌ها و شبیه‌سازهای Android و iOS.",
+      "playwright": "تست End-to-End مرورگر برای مسیرهای حیاتی کاربر."
+    }
   }
 }

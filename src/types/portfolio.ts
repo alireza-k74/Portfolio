@@ -68,6 +68,36 @@ export type SkillCategory = {
   skills: string[]
 }
 
+export type TestingPlatformId = 'mobile' | 'web'
+
+export type TestingToolId =
+  | 'jest'
+  | 'vitest'
+  | 'testing-library-react-native'
+  | 'testing-library-react'
+  | 'zustand-store-testing'
+  | 'maestro'
+  | 'playwright'
+
+export type TestingCategoryId =
+  'unit' | 'store' | 'component' | 'integration' | 'smoke' | 'e2e'
+
+export type TestingTool = {
+  id: TestingToolId
+  name: string
+  /** When true, tool is selected based on project requirements */
+  projectDependent?: boolean
+}
+
+export type TestingPlatform = {
+  id: TestingPlatformId
+  tools: TestingTool[]
+}
+
+export type TestingCategory = {
+  id: TestingCategoryId
+}
+
 export type EducationItem = {
   id: string
   institution: string
