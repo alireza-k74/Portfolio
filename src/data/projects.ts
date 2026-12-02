@@ -200,6 +200,41 @@ export const projects: Project[] = [
     results: ['Published on Cafe Bazaar'],
   },
   {
+    id: 'ayarjo',
+    title: 'Ayarjo | عیارجو',
+    description:
+      'Offline gold pricing calculator for karat, making fee, profit, and VAT — built for jewelers and gold shops.',
+    longDescription:
+      'Ayarjo (عیارجو) is a specialized React Native gold calculator for fast, precise selling-price calculations entirely on-device. Enter the base price per gram of 18k gold, choose karat (presets or custom), add one or more weight rows, and configure making fee (percentage or fixed per gram), profit, and VAT to see per-item breakdowns and totals. Includes saved calculator presets, calculation history, shareable text/receipts, onboarding and in-app tutorial, Persian/English with RTL/LTR, and light/dark/system themes. Offline-first pricing math with local persistence via MMKV and Keychain — no live market feed, accounts, or cloud sync.',
+    category: 'ai',
+    technologies: [
+      'React Native',
+      'TypeScript',
+      'Zustand',
+      'MMKV',
+      'Reanimated',
+      'i18next',
+    ],
+    featured: true,
+    status: 'completed',
+    githubUrl: 'https://github.com/alireza-k74/Ayarjo',
+    tags: ['React Native', 'Mobile', 'TypeScript', 'AI-built', 'Cursor'],
+    image: '/projects/mobile.svg',
+    features: [
+      'Manual 18k base price with karat presets and custom karat',
+      'Making fee as percentage or fixed amount per gram',
+      'Configurable profit and VAT with transparent rules',
+      'Multiple weight rows with per-item breakdown and totals',
+      'Saved calculator presets, history, and shareable receipts',
+      'Clipboard copy for price, total, and breakdown',
+      'Onboarding, in-app tutorial, and clear local data',
+      'Persian and English with RTL/LTR and light/dark/system themes',
+      'Fully offline calculations with MMKV and Keychain persistence',
+    ],
+    architecture:
+      'Feature-oriented React Native app with Zustand stores, MMKV/Keychain persistence, pure calculation engine, and React Navigation native-stack.',
+  },
+  {
     id: 'noteapp-aspnet',
     title: 'NoteApp',
     description:

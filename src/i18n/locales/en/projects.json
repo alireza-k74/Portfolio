@@ -122,6 +122,19 @@
         "0": "Published on Cafe Bazaar"
       }
     },
+    "ayarjo": {
+      "title": "Ayarjo | عیارجو",
+      "description": "Offline gold pricing calculator for karat, making fee, profit, and VAT — built for jewelers and gold shops.",
+      "longDescription": "Ayarjo (عیارجو) is a specialized React Native gold calculator for fast, precise selling-price calculations entirely on-device. Enter the base price per gram of 18k gold, choose karat (presets or custom), add one or more weight rows, and configure making fee (percentage or fixed per gram), profit, and VAT to see per-item breakdowns and totals. Includes saved calculator presets, calculation history, shareable text/receipts, onboarding and in-app tutorial, Persian/English with RTL/LTR, and light/dark/system themes. Offline-first pricing math with local persistence via MMKV and Keychain — no live market feed, accounts, or cloud sync.",
+      "features": {
+        "0": "Manual 18k base price with karat presets and custom karat",
+        "1": "Making fee, profit, and VAT with transparent pricing rules",
+        "2": "Multiple weight rows with per-item breakdown and totals",
+        "3": "Saved presets, history, shareable receipts, and clipboard copy",
+        "4": "Offline calculations with Persian/English UI and theme support"
+      },
+      "architecture": "Feature-oriented React Native app with Zustand stores, MMKV/Keychain persistence, pure calculation engine, and React Navigation native-stack."
+    },
     "noteapp-aspnet": {
       "title": "NoteApp",
       "description": "Full-stack note management web app with ASP.NET Core backend and React frontend.",
