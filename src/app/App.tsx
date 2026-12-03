@@ -1,3 +1,4 @@
+import { Analytics } from '@vercel/analytics/react'
 import { RouterProvider } from 'react-router-dom'
 
 import { AppProviders } from '@/app/providers/AppProviders'
@@ -7,6 +8,7 @@ export default function App() {
   return (
     <AppProviders>
       <RouterProvider router={router} />
+      <Analytics />
     </AppProviders>
   )
 }
